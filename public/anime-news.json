@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "20922eb2dfc8c906c899f8b2",
+      "titleOriginal": "Shirokuro's Mobgao Reijō Manga Gets TV 'Light Anime' Starting on January 7",
+      "contentHash": "3048a412e6f2f5344746ab66",
+      "source": "Anime News Network",
+      "sourceId": "ann",
+      "url": "https://www.animenewsnetwork.com/news/2026-11-28/shirokuro-mobgao-reijo-manga-gets-tv-light-anime-starting-on-january-7/.244281",
+      "publishedAt": "2026-11-29T04:04:51.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/20922eb2dfc8c906c899f8b2.jpg",
+      "title": "มังงะ Mobgao Reijō ของ Shirokuro เตรียมทำเป็นไลท์อนิเมะ 7 ม.ค. นี้",
+      "summary": "มังงะเรื่อง Mobgao Reijō เกี่ยวกับนักเรียนมัธยมที่เกิดใหม่เป็นนางร้ายในเกมจีบหนุ่ม จะถูกนำมาสร้างเป็นไลท์อนิเมะ โดยได้ Ayaka Ōhashi มาร่วมพากย์เสียง",
+      "category": "release",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG8/cms/news.10/244281/mobgao.jpg"
+    },
+    {
+      "id": "1ae510e36e18bf6e70e7e2a6",
+      "titleOriginal": "Free Fire: Daybreak TV Anime Confirms April 2027 Debut in 2nd Trailer",
+      "contentHash": "31409798fe00703efdd07af0",
+      "source": "Anime News Network",
+      "sourceId": "ann",
+      "url": "https://www.animenewsnetwork.com/news/2026-11-28/free-fire-daybreak-tv-anime-confirms-april-2027-debut-in-2nd-trailer/.244283",
+      "publishedAt": "2026-11-29T02:56:33.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/1ae510e36e18bf6e70e7e2a6.jpg",
+      "title": "อนิเมะ Free Fire: Daybreak เผยตัวอย่างที่ 2 พร้อมยืนยันฉาย เม.ย. 2027",
+      "summary": "อนิเมะที่สร้างจากเกมยิงแนวแบทเทิลรอยัลเรื่อง Free Fire: Daybreak กำกับโดย Ken Takahashi จากสตูดิโอ Candy Box มีกำหนดออกอากาศในเดือนเมษายน 2027",
+      "category": "release",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ9/youtube/y1rbze4vCI0.jpg"
+    },
+    {
       "id": "1b7e90bb7b780e6d51808443",
       "titleOriginal": "WIT Studio's Original Anime LONA Premieres in April 2027",
       "contentHash": "ecee297f7c5043cd9ef99ae8",
@@ -223,41 +255,9 @@
       "aiSummarized": true,
       "summaryBasis": "feed_excerpt",
       "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD3/cms/news.10/244273/d00b160b-3f96-4486-9ea4-596bdaaa6115.webp"
-    },
-    {
-      "id": "ec0f08419a2262f7f13db1bc",
-      "titleOriginal": "Medaka Kuroiwa is Impervious to My Charms Season 2 Reveals Song Artists, January 5 Debut in Video",
-      "contentHash": "0e03245f1fca190138203eed",
-      "source": "Anime News Network",
-      "sourceId": "ann",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-28/medaka-kuroiwa-is-impervious-to-my-charms-season-2-reveals-song-artists-january-5-debut-in-video/.244272",
-      "publishedAt": "2026-11-28T09:48:56.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/ec0f08419a2262f7f13db1bc.jpg",
-      "title": "อนิเมะ Medaka Kuroiwa is Impervious to My Charms ซีซัน 2 เผยศิลปินเพลงประกอบและกำหนดฉาย",
-      "summary": "อนิเมะ Medaka Kuroiwa is Impervious to My Charms ซีซัน 2 เผยศิลปินเพลงเปิดและปิดคือ HIMEHINA และ Straight Angeli พร้อมยืนยันวันฉาย 5 มกราคม",
-      "category": "announcement",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/youtube/dQx6SfmOiN0.jpg"
-    },
-    {
-      "id": "01237ab503e538bc7700ee09",
-      "titleOriginal": "Gundam Seed Freedom Zero Anime's Trailer Unveils Theme Songs",
-      "contentHash": "40ae26bd79f2148dd7f24ec5",
-      "source": "Anime News Network",
-      "sourceId": "ann",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-28/gundam-seed-freedom-zero-anime-trailer-unveils-theme-songs/.244270",
-      "publishedAt": "2026-11-28T09:28:57.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/01237ab503e538bc7700ee09.jpg",
-      "title": "ตัวอย่างอนิเมะ Gundam Seed Freedom Zero เผยเพลงประกอบ",
-      "summary": "ตัวอย่างอนิเมะ Gundam Seed Freedom Zero เปิดเผยเพลงประกอบโดย Takanori Nishikawa ร่วมกับ t.komuro และวง See-Saw",
-      "category": "trailer",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFG/cms/news.10/244270/kv-3b.jpg"
     }
   ],
-  "updatedAt": "2026-11-28T19:59:02.750Z",
+  "updatedAt": "2026-11-29T07:23:04.437Z",
   "unavailableSources": [],
   "sources": [
     {
