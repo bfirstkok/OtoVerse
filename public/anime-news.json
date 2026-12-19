@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "9339d2a97e2e472a1438a7b9",
+      "titleOriginal": "Black Clover Season 2 Anime Visual Puts Yami and Nacht in the Fierce Battle Spotlight",
+      "contentHash": "829dd163a14444b7bf97ed93",
+      "source": "Crunchyroll",
+      "sourceId": "crunchyroll",
+      "url": "https://crunchyroll.com/news/latest/2026/12/19/black-clover-season-2-anime-yami-nacht-fierce-battle-visual",
+      "publishedAt": "2026-12-19T15:20:00.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/9339d2a97e2e472a1438a7b9.jpg",
+      "title": "Black Clover ซีซัน 2 เผยภาพวิชวลใหม่เน้นฉากต่อสู้ของ Yami และ Nacht",
+      "summary": "มีการปล่อยภาพวิชวลใหม่ของ Black Clover ซีซัน 2 ที่เน้นตัวละคร Yami และ Nacht ในการต่อสู้ พร้อมทั้งมีการเผยแพร่วิดีโอไฮไลต์การต่อสู้ของซีซันนี้ออกมาให้ชมกันแล้ว",
+      "category": "announcement",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://a.storyblok.com/f/178900/960x540/3fd3118ce4/black-clover-s2-pv.jpg"
+    },
+    {
       "id": "fa12455ca9ab3bbd666c9d5f",
       "titleOriginal": "Gokigenyo, Ikkyoku Ikaga? Anime Reveals 2027 Broadcast, Teaser Trailer and Visual",
       "contentHash": "bd623148fb9f8b4a02c19f2e",
@@ -239,25 +255,9 @@
       "aiSummarized": true,
       "summaryBasis": "feed_excerpt",
       "sourceImageUrl": "https://a.storyblok.com/f/178900/1492x839/af6cf04404/akari-the-final-boss-girl.png"
-    },
-    {
-      "id": "63796143a44f8f8c1789aa59",
-      "titleOriginal": "ONE PIECE and the Fine Art of Setting up Big Ensemble Fights",
-      "contentHash": "4241e1ab726194df0ed3814f",
-      "source": "Crunchyroll",
-      "sourceId": "crunchyroll",
-      "url": "https://crunchyroll.com/news/features/2026/12/18/one-piece-marineford-fights",
-      "publishedAt": "2026-12-18T18:00:00.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/63796143a44f8f8c1789aa59.jpg",
-      "title": "วิเคราะห์การจัดฉากต่อสู้แบบกลุ่มใน ONE PIECE",
-      "summary": "บทความวิเคราะห์วิธีการจัดฉากการต่อสู้แบบกลุ่มขนาดใหญ่ใน ONE PIECE โดยยกตัวอย่างความสำเร็จจากภาค Marineford",
-      "category": "industry",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://a.storyblok.com/f/178900/960x540/6be8c0a708/one-piece.jpg"
     }
   ],
-  "updatedAt": "2026-12-19T11:59:50.837Z",
+  "updatedAt": "2026-12-19T17:00:39.330Z",
   "unavailableSources": [],
   "sources": [
     {
