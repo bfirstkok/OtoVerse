@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "f627f48b397a28829844f55c",
+      "titleOriginal": "Voice Actor Tasuku Hatanaka Releases 10th Anniversary Artist Debut Video",
+      "contentHash": "f99fcb803aeadcb5b1608fb9",
+      "source": "Crunchyroll",
+      "sourceId": "crunchyroll",
+      "url": "https://crunchyroll.com/news/latest/2026/12/21/voice-actor-tasuku-hatanaka-10th-anniversary-artist-debut-video",
+      "publishedAt": "2026-12-21T00:44:00.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/f627f48b397a28829844f55c.jpg",
+      "title": "Tasuku Hatanaka ปล่อยวิดีโอฉลองครบรอบ 10 ปีในฐานะศิลปิน",
+      "summary": "นักพากย์ Tasuku Hatanaka ปล่อยวิดีโอฉลองครบรอบ 10 ปีการเดบิวต์ในฐานะศิลปิน โดยมีกำหนดวางจำหน่ายอัลบั้มรวมเพลงที่ดีที่สุดชุดแรกในวันที่ 24 มีนาคม 2027",
+      "category": "announcement",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://a.storyblok.com/f/178900/960x540/b0ac9a3056/tasuku-hatanaka-10th-anniversary-video.jpg"
+    },
+    {
       "id": "0f8ccf726332caffa8737538",
       "titleOriginal": "Jump Festa 2027: All the Big News from the Event!",
       "contentHash": "ca51742438d5a5f9a15fb52a",
@@ -239,25 +255,9 @@
       "aiSummarized": true,
       "summaryBasis": "feed_excerpt",
       "sourceImageUrl": "https://a.storyblok.com/f/178900/1920x1080/aff2321f1c/mashle-season-3-trailer-hero.png"
-    },
-    {
-      "id": "8723cd558bbe1fad60e42677",
-      "titleOriginal": "Chainsaw Man Assassins Arc TV Anime Premieres in Summer 2027",
-      "contentHash": "732513e864b3a8fd4357af53",
-      "source": "Crunchyroll",
-      "sourceId": "crunchyroll",
-      "url": "https://crunchyroll.com/news/latest/2026/12/20/chainsaw-man-assassins-arc-tv-anime-summer-2027-premiere-teaser-trailer",
-      "publishedAt": "2026-12-20T03:59:00.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/8723cd558bbe1fad60e42677.png",
-      "title": "Chainsaw Man ภาค Assassins Arc เตรียมฉายฤดูร้อนปี 2027",
-      "summary": "อนิเมะ Chainsaw Man ภาค Assassins Arc มีกำหนดฉายในช่วงฤดูร้อนปี 2027 พร้อมปล่อยตัวอย่างใหม่ในงาน Jump Festa 2027",
-      "category": "release",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://a.storyblok.com/f/178900/1507x796/b38312dc0d/chainsaw-man-assassins-arc.png"
     }
   ],
-  "updatedAt": "2026-12-20T21:34:19.459Z",
+  "updatedAt": "2026-12-21T05:34:57.636Z",
   "unavailableSources": [],
   "sources": [
     {
