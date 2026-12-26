@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6c6ff2221b6b077cfe40c087",
+      "titleOriginal": "The Vermilion Mask Anime Shares First Cour Finale Illustration",
+      "contentHash": "5179e0115beea07b0340f6f6",
+      "source": "Crunchyroll",
+      "sourceId": "crunchyroll",
+      "url": "https://crunchyroll.com/news/latest/2026/12/26/the-vermilion-mask-anime-first-cour-finale-illustration",
+      "publishedAt": "2026-12-26T12:46:00.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/6c6ff2221b6b077cfe40c087.jpg",
+      "title": "The Vermilion Mask เผยภาพฉลองตอนจบของคูร์แรก",
+      "summary": "อนิเมะ The Vermilion Mask เผยภาพประกอบฉลองการจบของคูร์แรก โดยคูร์ที่สองมีกำหนดออกอากาศในเดือนเมษายน 2027",
+      "category": "announcement",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://a.storyblok.com/f/178900/1920x1080/7a1eb1310d/vermillion-mask-ep12.jpeg"
+    },
+    {
+      "id": "dcd936368bcbfe57e6f237b9",
+      "titleOriginal": "MURCIÉLAGO Anime Introduces Hinako Tozakura in New Character Trailer",
+      "contentHash": "f3012d5fb8fd6096547051f6",
+      "source": "Crunchyroll",
+      "sourceId": "crunchyroll",
+      "url": "https://crunchyroll.com/news/latest/2026/12/26/murcielago-anime-hinako-tozakura-character-trailer",
+      "publishedAt": "2026-12-26T12:41:00.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/dcd936368bcbfe57e6f237b9.jpg",
+      "title": "MURCIÉLAGO ปล่อยตัวอย่างแนะนำตัวละคร Hinako Tozakura",
+      "summary": "อนิเมะ MURCIÉLAGO ที่ดัดแปลงจากมังงะของ Yoshimurakana ปล่อยตัวอย่างแนะนำตัวละคร Hinako Tozakura โดยจะเริ่มออกอากาศในวันที่ 9 มกราคม",
+      "category": "trailer",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://a.storyblok.com/f/178900/1280x720/fddcf56228/murcielago_header5.jpg"
+    },
+    {
       "id": "22ae6b0c55868e7ac3a7c555",
       "titleOriginal": "Spira Spica Shares My Dress-Up Darling Season 2 Anime Opening Song Collab Music Video",
       "contentHash": "16f0182eb8ec56973180b520",
@@ -223,41 +255,9 @@
       "aiSummarized": true,
       "summaryBasis": "feed_excerpt",
       "sourceImageUrl": "https://a.storyblok.com/f/178900/960x540/43c5aff5bb/promise-me-the-spotlight.jpg"
-    },
-    {
-      "id": "e36e607cf6a9a4b2637c2d57",
-      "titleOriginal": "The Cat and the Dragon Season 2 Anime Releases New Key Visual",
-      "contentHash": "c20e770616f166ee5680dca7",
-      "source": "Crunchyroll",
-      "sourceId": "crunchyroll",
-      "url": "https://crunchyroll.com/news/latest/2026/12/25/the-cat-and-the-dragon-season-2-anime-key-visual",
-      "publishedAt": "2026-12-25T10:10:00.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/e36e607cf6a9a4b2637c2d57.jpg",
-      "title": "The Cat and the Dragon ซีซัน 2 เผยภาพวิชวลใหม่",
-      "summary": "อนิเมะ The Cat and the Dragon ซีซัน 2 ปล่อยภาพคีย์วิชวลใหม่ โดย Crunchyroll จะสตรีมซีรีส์นี้พร้อมกับการออกอากาศ",
-      "category": "announcement",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://a.storyblok.com/f/178900/1460x821/51582d9753/the-cat-and-the-dragon-season-2.jpg"
-    },
-    {
-      "id": "18abf9047c0f37b7f5a755e1",
-      "titleOriginal": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now Anime Previews Ending Theme Song in New Trailer",
-      "contentHash": "f339c0e9317e30400eb0c6d4",
-      "source": "Crunchyroll",
-      "sourceId": "crunchyroll",
-      "url": "https://crunchyroll.com/news/latest/2026/12/25/i-lost-my-adventurers-license-but-its-fine-because-i-have-an-adorable-daughter-now-anime-ending-theme-song-trailer",
-      "publishedAt": "2026-12-25T09:40:00.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/18abf9047c0f37b7f5a755e1.jpg",
-      "title": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now เผยตัวอย่างเพลงจบ",
-      "summary": "อนิเมะแนวแฟนตาซี I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now ปล่อยตัวอย่างเพลงจบในวิดีโอใหม่ โดย Crunchyroll จะสตรีมเรื่องนี้พร้อมกับการออกอากาศ",
-      "category": "trailer",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://a.storyblok.com/f/178900/960x540/760c5575a6/i-lost-my-adventurers-license-but-its-fine-because-i-have-an-adorable-daughter-now.jpg"
     }
   ],
-  "updatedAt": "2026-12-26T05:49:51.393Z",
+  "updatedAt": "2026-12-26T12:58:50.276Z",
   "unavailableSources": [],
   "sources": [
     {
