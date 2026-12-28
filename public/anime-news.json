@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "edc5bc9d9e2bad5febe01840",
+      "titleOriginal": "Ace of the Diamond Manga Author Celebrates act II -Second Season- Cour 2 Anime Finale with Special Illustration",
+      "contentHash": "b174063c84c5a997b83f3ff2",
+      "source": "Crunchyroll",
+      "sourceId": "crunchyroll",
+      "url": "https://crunchyroll.com/news/latest/2026/12/28/ace-of-the-diamond-anime-finale-manga-author-special-illustration",
+      "publishedAt": "2026-12-28T01:53:00.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/edc5bc9d9e2bad5febe01840.jpg",
+      "title": "ผู้เขียนมังงะ Ace of the Diamond ฉลองตอนจบอนิเมะซีซัน 2 ด้วยภาพวาดพิเศษ",
+      "summary": "ผู้เขียนมังงะ Ace of the Diamond ได้วาดภาพพิเศษเพื่อฉลองการออกอากาศตอนจบของอนิเมะภาค act II -Second Season- ซึ่งฉายไปเมื่อวันที่ 27 ธันวาคมที่ผ่านมา",
+      "category": "announcement",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://a.storyblok.com/f/178900/960x540/2ac0b3df45/ace-of-the-diamond.jpg"
+    },
+    {
+      "id": "49967dd9d504c0a416bf20d3",
+      "titleOriginal": "New Voice Actor Unit UNiTiUM Releases Debut Song \"IOLITE\" Music Video",
+      "contentHash": "19717f9713d74f3824327a78",
+      "source": "Crunchyroll",
+      "sourceId": "crunchyroll",
+      "url": "https://crunchyroll.com/news/latest/2026/12/28/unitium-new-voice-actor-unit-debut-song-iolite-music-video",
+      "publishedAt": "2026-12-28T00:55:00.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/49967dd9d504c0a416bf20d3.jpg",
+      "title": "ยูนิตนักพากย์น้องใหม่ UNiTiUM ปล่อยมิวสิกวิดีโอเพลงเดบิวต์ IOLITE",
+      "summary": "ยูนิตนักพากย์คู่หู UNiTiUM ได้เปิดเผยตัวตนอย่างเป็นทางการในงานอีเวนต์เมื่อวันที่ 27 ธันวาคม พร้อมปล่อยมิวสิกวิดีโอเพลงเดบิวต์ที่มีชื่อว่า IOLITE",
+      "category": "release",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://a.storyblok.com/f/178900/960x540/5cb63d6b7c/unitium-header.jpg"
+    },
+    {
       "id": "68f18bb393b290b35c6c425a",
       "titleOriginal": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
       "contentHash": "f496aaa3fcd8d2fd0ff8ee40",
@@ -223,41 +255,9 @@
       "aiSummarized": true,
       "summaryBasis": "feed_excerpt",
       "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/news.10/245238/00000121.jpg"
-    },
-    {
-      "id": "eda28bbbe2afc37af2fdbf90",
-      "titleOriginal": "Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime",
-      "contentHash": "45ce9102aa8ee9acb6c77172",
-      "source": "Anime News Network",
-      "sourceId": "ann",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237",
-      "publishedAt": "2026-12-26T14:04:52.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/eda28bbbe2afc37af2fdbf90.jpg",
-      "title": "มังงะภาคแยกของ Cosmic Princess Kaguya! ได้รับการสร้างเป็นอนิเมะ",
-      "summary": "ทีมงานจากภาพยนตร์กลับมารวมตัวกันสร้างอนิเมะแนวคอมเมดี้เกี่ยวกับอาหาร ซึ่งเป็นเรื่องราวที่เกิดขึ้น 10 ปีหลังจากภาพยนตร์",
-      "category": "announcement",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPD/youtube/eWtO67-0leE.jpg"
-    },
-    {
-      "id": "5ccbe49a60414e85e33ad012",
-      "titleOriginal": "A Tale of the Secret Saint Season 2 Anime Announced",
-      "contentHash": "343ceb3eefe4a98b32899d75",
-      "source": "Crunchyroll",
-      "sourceId": "crunchyroll",
-      "url": "https://crunchyroll.com/news/latest/2026/12/26/a-tale-of-the-secret-saint-season-2-anime-announced",
-      "publishedAt": "2026-12-26T13:56:00.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/5ccbe49a60414e85e33ad012.jpg",
-      "title": "ประกาศสร้าง A Tale of the Secret Saint ซีซัน 2",
-      "summary": "มีการประกาศสร้างอนิเมะ A Tale of the Secret Saint ซีซัน 2 โดย Crunchyroll เป็นผู้สตรีมซีซันแรกที่ดัดแปลงจากไลท์โนเวลแฟนตาซี",
-      "category": "announcement",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://a.storyblok.com/f/178900/960x540/5100a76fb8/a_tale_of_the_secret_saint_header2.jpg"
     }
   ],
-  "updatedAt": "2026-12-27T22:14:15.814Z",
+  "updatedAt": "2026-12-28T06:22:34.239Z",
   "unavailableSources": [],
   "sources": [
     {
