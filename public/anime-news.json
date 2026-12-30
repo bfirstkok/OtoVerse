@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "85be64d5ab4d20674c580c4b",
+      "titleOriginal": "Mobile Suit Gundam Battle Operation 2 Announces End of Service",
+      "contentHash": "548dde8250c812201f9b4db2",
+      "source": "Crunchyroll",
+      "sourceId": "crunchyroll",
+      "url": "https://crunchyroll.com/news/latest/2026/12/29/mobile-suit-gundam-battle-operation-2-announces-end-of-service",
+      "publishedAt": "2026-12-29T20:03:00.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/85be64d5ab4d20674c580c4b.png",
+      "title": "Mobile Suit Gundam Battle Operation 2 ประกาศยุติการให้บริการ",
+      "summary": "Mobile Suit Gundam Battle Operation 2 ประกาศยุติการให้บริการในปีหน้า โดยจะมีเวอร์ชันออฟไลน์ตามออกมาหลังจากนั้น",
+      "category": "industry",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://a.storyblok.com/f/178900/960x540/f11a4c07bd/battle-operation-2.png"
+    },
+    {
       "id": "62fa03cd78b2ec5c9a50a77e",
       "titleOriginal": "Year in Review: Our Favorite Anime, Donghua, Moments & More From 2026",
       "contentHash": "9d490963c6fa7204d048828c",
@@ -238,25 +254,9 @@
       "aiSummarized": true,
       "summaryBasis": "feed_excerpt",
       "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/news.10/242682/zombie-kv.jpg"
-    },
-    {
-      "id": "2ede2eff9d8c3419f778f36a",
-      "titleOriginal": "RuriDragon TV Anime Reveals Main Cast, Staff, Fall Debut in Teaser Video",
-      "contentHash": "6898946061499831cd085104",
-      "source": "Anime News Network",
-      "sourceId": "ann",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-28/ruridragon-tv-anime-reveals-main-cast-staff-fall-debut-in-teaser-video/.245296",
-      "publishedAt": "2026-12-28T17:31:44.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/2ede2eff9d8c3419f778f36a.jpg",
-      "title": "RuriDragon เผยรายชื่อทีมงานและนักพากย์",
-      "summary": "อนิเมะ RuriDragon เผยรายชื่อทีมงานและนักพากย์หลักผ่านวิดีโอทีเซอร์ โดย Chiaki Omigawa จะกลับมารับบท Ruri Aoki อีกครั้ง และมีกำหนดฉายในช่วงฤดูใบไม้ร่วง",
-      "category": "announcement",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE8/youtube/WMi8t4szhok.jpg"
     }
   ],
-  "updatedAt": "2026-12-29T19:56:21.507Z",
+  "updatedAt": "2026-12-30T06:18:12.658Z",
   "unavailableSources": [],
   "sources": [
     {
