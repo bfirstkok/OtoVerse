@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5f068e3351949a1728a6d107",
+      "titleOriginal": "In Memoriam",
+      "contentHash": "ec99c350d31376feef29d6a0",
+      "source": "Anime News Network",
+      "sourceId": "ann",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-31/in-memoriam/.245151",
+      "publishedAt": "2027-01-01T04:50:00.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/5f068e3351949a1728a6d107.jpg",
+      "title": "รำลึกถึงผู้จากไป",
+      "summary": "ข้อความรำลึกถึงผู้ที่จากไปในปี 2026",
+      "category": "industry",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/245151/depositphotos-644419636-l.jpg"
+    },
+    {
+      "id": "b38bb1d3f1a58c396f024d7b",
+      "titleOriginal": "LONA Original Anime's 1st 4 Minutes Streamed",
+      "contentHash": "ab48fea1943587b3519d4985",
+      "source": "Anime News Network",
+      "sourceId": "ann",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366",
+      "publishedAt": "2027-01-01T03:01:40.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/b38bb1d3f1a58c396f024d7b.jpg",
+      "title": "เผยคลิป 4 นาทีแรกของอนิเมะออริจินัล LONA",
+      "summary": "อนิเมะจาก Wit Studio จะเริ่มฉายในเดือนเมษายน โดยสตรีมผ่านทาง HIDIVE",
+      "category": "trailer",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLH/youtube/Ne7K61aXGmU.jpg"
+    },
+    {
       "id": "95f7f4e4e50db2ab8114b5b9",
       "titleOriginal": "Rock Band Unison Square Garden Returns From Hiatus With March Concerts",
       "contentHash": "c8e61b5ae8f51cfad4a4f7b1",
@@ -223,41 +255,9 @@
       "aiSummarized": true,
       "summaryBasis": "feed_excerpt",
       "sourceImageUrl": "https://a.storyblok.com/f/178900/1920x1080/5363f6be19/nia-liston-the-merciless-maiden-cour-2-hero-2.png"
-    },
-    {
-      "id": "beb7e5df6ad9ecd492c6820c",
-      "titleOriginal": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
-      "contentHash": "ad9694ae44e9000289637f6c",
-      "source": "Anime News Network",
-      "sourceId": "ann",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
-      "publishedAt": "2026-12-29T10:10:53.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/beb7e5df6ad9ecd492c6820c.jpg",
-      "title": "เผยรายชื่อนักพากย์และเพลงประกอบใหม่ของ Nia Liston: The Merciless Maiden",
-      "summary": "อนิเมะ Nia Liston: The Merciless Maiden เผยรายชื่อนักพากย์เพิ่มเติม ได้แก่ Ryōta Ōsaka, Jun Kasama, Mariya Ise และ Daisuke Hirakawa พร้อมเปิดตัวเพลงประกอบใหม่สำหรับพาร์ทที่ 2",
-      "category": "announcement",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/youtube/ndF0QGmMMnc.jpg"
-    },
-    {
-      "id": "7221db7fc75c92d1f7358714",
-      "titleOriginal": "Variety: Sony Removes 103-Minute Unofficial AI-Generated Demon Slayer Video",
-      "contentHash": "f3df3e63be9d611e237193a9",
-      "source": "Anime News Network",
-      "sourceId": "ann",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-28/variety-sony-removes-103-minute-unofficial-ai-generated-demon-slayer-video/.245315",
-      "publishedAt": "2026-12-29T02:29:50.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/7221db7fc75c92d1f7358714.jpg",
-      "title": "Sony ลบวิดีโอ Demon Slayer ที่สร้างด้วย AI",
-      "summary": "Sony สั่งลบวิดีโอความยาว 103 นาทีที่ดัดแปลงเนื้อหาช่วงสุดท้ายของมังงะ Demon Slayer เนื่องจากละเมิดลิขสิทธิ์ โดยระบุว่าเป็นวิดีโอที่สร้างขึ้นโดย AI",
-      "category": "industry",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIH/cms/news.8/227747/kimetsu.jpg"
     }
   ],
-  "updatedAt": "2026-12-31T23:34:10.768Z",
+  "updatedAt": "2027-01-01T06:49:32.973Z",
   "unavailableSources": [],
   "sources": [
     {
