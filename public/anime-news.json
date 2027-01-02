@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "ddc2f6bef9cb0970c244eaa6",
+      "titleOriginal": "The Fledgling Demon Lord's Starter Shop English Dub Now Streaming on Crunchyroll",
+      "contentHash": "1b16275b54805966bdeded3e",
+      "source": "Crunchyroll",
+      "sourceId": "crunchyroll",
+      "url": "https://crunchyroll.com/news/announcements/2027/1/2/the-fledgling-demon-lords-starter-shop-anime-english-dub-now-streaming-on-crunchyroll",
+      "publishedAt": "2027-01-02T04:00:00.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/ddc2f6bef9cb0970c244eaa6.jpg",
+      "title": "The Fledgling Demon Lord's Starter Shop ฉบับพากย์ภาษาอังกฤษสตรีมบน Crunchyroll แล้ว",
+      "summary": "อนิเมะ The Fledgling Demon Lord's Starter Shop ฉบับพากย์ภาษาอังกฤษเปิดให้รับชมบน Crunchyroll โดยมี Brandon Allan Majella รับบทพากย์เป็น Villager",
+      "category": "release",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://a.storyblok.com/f/178900/1460x821/4aa58a6378/the-fledgling-demon-lords-starter-shop.jpg"
+    },
+    {
       "id": "138686339850b2c592998989",
       "titleOriginal": "Laid-Back Camp Season 4 Anime Premieres on April 1, 2027",
       "contentHash": "e2124db4799b3bb9ea6c2a49",
@@ -239,25 +255,9 @@
       "aiSummarized": true,
       "summaryBasis": "feed_excerpt",
       "sourceImageUrl": "https://a.storyblok.com/f/178900/1920x1080/8266008b2a/monogatari-series-off-monster-season-wazamonogatari-karen-ogre.jpg"
-    },
-    {
-      "id": "42043839ce2add4c2a1aefb1",
-      "titleOriginal": "'Jack-of-All-Trades, Party of None' Anime's 2nd Season Debuts in July 2027",
-      "contentHash": "b075e25cbf8197ac78a61d82",
-      "source": "Anime News Network",
-      "sourceId": "ann",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-31/jack-of-all-trades-party-of-none-anime-2nd-season-debuts-in-july-2027/.245357",
-      "publishedAt": "2026-12-31T15:00:00.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/42043839ce2add4c2a1aefb1.jpg",
-      "title": "Jack-of-All-Trades, Party of None ซีซัน 2 เผยภาพทีเซอร์และทีมงาน",
-      "summary": "อนิเมะ Jack-of-All-Trades, Party of None ซีซัน 2 มีกำหนดฉายในเดือนกรกฎาคม 2027 พร้อมเปิดเผยภาพทีเซอร์และทีมงานที่กลับมาทำหน้าที่เดิม",
-      "category": "announcement",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPJ/cms/news.10/245357/jack-s2-teaser.jpg"
     }
   ],
-  "updatedAt": "2027-01-01T19:49:19.317Z",
+  "updatedAt": "2027-01-02T06:04:53.858Z",
   "unavailableSources": [],
   "sources": [
     {
