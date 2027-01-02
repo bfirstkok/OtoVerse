@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "890fb91603d9a859e6ebb867",
+      "titleOriginal": "The Cat and the Dragon Season 2 Anime Shares Creditless Opening and Ending Videos",
+      "contentHash": "51ae8b056b12271ce12e4aa5",
+      "source": "Crunchyroll",
+      "sourceId": "crunchyroll",
+      "url": "https://crunchyroll.com/news/latest/2027/1/2/the-cat-and-the-dragon-season-2-anime-creditless-opening-ending",
+      "publishedAt": "2027-01-02T13:26:00.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/890fb91603d9a859e6ebb867.jpg",
+      "title": "อนิเมะ The Cat and the Dragon ซีซัน 2 เผยคลิปเปิดและปิดแบบไม่มีเครดิต",
+      "summary": "Crunchyroll เผยแพร่วิดีโอเพลงเปิดและเพลงปิดแบบไม่มีเครดิตของอนิเมะ The Cat and the Dragon ซีซัน 2 ซึ่งดัดแปลงมาจากไลท์โนเวลแนวแฟนตาซี",
+      "category": "trailer",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://a.storyblok.com/f/178900/1560x878/b4d0886244/the_cat_and_the_dragon_season2_ed_header.jpg"
+    },
+    {
+      "id": "fda9d91aaf153836424a7419",
+      "titleOriginal": "Crunchyroll Reveals English Dub Cast, Staff for The Fledgling Demon Lord's Starter Shop Anime",
+      "contentHash": "78d89e427b3688574b7aa093",
+      "source": "Anime News Network",
+      "sourceId": "ann",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-02/crunchyroll-reveals-english-dub-cast-staff-for-the-fledgling-demon-lord-starter-shop-anime/.245389",
+      "publishedAt": "2027-01-02T08:05:37.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/fda9d91aaf153836424a7419.jpg",
+      "title": "Crunchyroll เผยรายชื่อนักพากย์และทีมงานฉบับพากย์อังกฤษของ The Fledgling Demon Lord's Starter Shop",
+      "summary": "Crunchyroll ประกาศรายชื่อนักพากย์และทีมงานสำหรับฉบับพากย์ภาษาอังกฤษของอนิเมะ The Fledgling Demon Lord's Starter Shop โดยตอนแรกเริ่มสตรีมแล้วพร้อมนักพากย์นำ Brandon Allan Majella",
+      "category": "announcement",
+      "aiSummarized": true,
+      "summaryBasis": "feed_excerpt",
+      "sourceImageUrl": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG9/cms/news.10/242541/sudachi.jpg"
+    },
+    {
       "id": "ddc2f6bef9cb0970c244eaa6",
       "titleOriginal": "The Fledgling Demon Lord's Starter Shop English Dub Now Streaming on Crunchyroll",
       "contentHash": "1b16275b54805966bdeded3e",
@@ -223,41 +255,9 @@
       "aiSummarized": true,
       "summaryBasis": "feed_excerpt",
       "sourceImageUrl": "https://a.storyblok.com/f/178900/960x540/f10dd45eb5/witch-hat-atelier-episode-4.jpg"
-    },
-    {
-      "id": "2416015cebf9c40ed5133443",
-      "titleOriginal": "Fate/EXTRA Record Game Shares Opening Movie, Theme Song Details, Anime Short",
-      "contentHash": "568b9139f93a49a4be5291c2",
-      "source": "Crunchyroll",
-      "sourceId": "crunchyroll",
-      "url": "https://crunchyroll.com/news/latest/2026/12/31/fate-extra-record-game-opening-movie-theme-song",
-      "publishedAt": "2026-12-31T16:00:00.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/2416015cebf9c40ed5133443.png",
-      "title": "Fate/EXTRA Record เผยคลิปเปิดตัวและรายละเอียดเพลงประกอบ",
-      "summary": "เกม Fate/EXTRA Record มีกำหนดวางจำหน่าย 28 มกราคม 2027 พร้อมเผยคลิปเปิดตัว รายละเอียดเพลง และอนิเมะสั้น",
-      "category": "release",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://a.storyblok.com/f/178900/1280x720/8e219c1855/fate-extra-record-opening-movie.png"
-    },
-    {
-      "id": "4f42f741f0e6447ff8f146b2",
-      "titleOriginal": "MONOGATARI Series OFF & MONSTER Season Wazamonogatari Karen Ogre Anime Available to Stream on Crunchyroll",
-      "contentHash": "088b0fe2d62dc0d3caf619ab",
-      "source": "Crunchyroll",
-      "sourceId": "crunchyroll",
-      "url": "https://crunchyroll.com/news/announcements/2026/12/31/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-anime-stream-crunchyroll",
-      "publishedAt": "2026-12-31T15:24:00.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/bfirstkok/OtoVerse/main/public/news-images/4f42f741f0e6447ff8f146b2.jpg",
-      "title": "MONOGATARI Series OFF & MONSTER Season Wazamonogatari ฉายแล้วบน Crunchyroll",
-      "summary": "อนิเมะ MONOGATARI Series OFF & MONSTER Season Wazamonogatari ซึ่งฉายในญี่ปุ่นเมื่อ 31 ธันวาคม สามารถรับชมได้ทาง Crunchyroll",
-      "category": "release",
-      "aiSummarized": true,
-      "summaryBasis": "feed_excerpt",
-      "sourceImageUrl": "https://a.storyblok.com/f/178900/1920x1080/8266008b2a/monogatari-series-off-monster-season-wazamonogatari-karen-ogre.jpg"
     }
   ],
-  "updatedAt": "2027-01-02T06:04:53.858Z",
+  "updatedAt": "2027-01-02T13:38:49.748Z",
   "unavailableSources": [],
   "sources": [
     {
